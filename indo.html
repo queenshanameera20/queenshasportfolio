@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pengenalan Project | Portofolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #FADCE3;
+    --light: #FFF0F5;
+    --white: #FFFFFF;
+    --rose: #B76E79;
+    --rose2: #D18D9A;
+    --text: #80636B;
+    --dark: #4A3038;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: var(--dark);
+}
+
+
+/* HEADER / STICKY NAVBAR */
+header {
+    background: rgba(250, 220, 227, 0.95);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(183, 110, 121, 0.10);
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--rose);
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--rose);
+}
+
+
+/* HERO */
+.hero {
+    min-height: 75vh;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #FFF0F5, #FADCE3);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.small-title {
+    color: var(--rose);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--rose);
+}
+
+.hero p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: auto;
+}
+
+.hero-button,
+.project-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: var(--rose);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.hero-button:hover,
+.project-link:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.subtitle {
+    color: var(--rose);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+}
+
+.about p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* PROJECT */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(183,110,121,.10);
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.card-image {
+    height: 190px;
+    background: var(--pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.number {
+    color: var(--rose);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.card-content h3 {
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.card-content p {
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* DETAIL THEATER */
+.detail-section,
+.cv-section {
+    background: var(--pink);
+}
+
+.detail-box,
+.review-box,
+.cv-box {
+    background: var(--white);
+    border-radius: 20px;
+    padding: 35px;
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(183,110,121,.08);
+}
+
+.detail-box h3,
+.review-box h3 {
+    color: var(--rose);
+    margin-bottom: 12px;
+}
+
+.detail-box p,
+.review-box p {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.detail-box ul {
+    padding-left: 22px;
+    color: var(--text);
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* THEATER GALLERY */
+.theater-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.theater-gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px 15px 0 0;
+}
+
+.photo-description {
+    background: var(--light);
+    padding: 18px;
+    border-radius: 0 0 15px 15px;
+}
+
+.photo-description h4 {
+    color: var(--rose);
+    margin-bottom: 8px;
+}
+
+.photo-description p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* RESENSI */
+.review-label {
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.review-card {
+    background: var(--light);
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* CV */
+.cv-top {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--pink);
+    margin-bottom: 25px;
+}
+
+.cv-avatar {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    background: var(--pink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+    margin: 0 auto 15px;
+}
+
+.cv-top h2 {
+    color: var(--rose);
+}
+
+.cv-top p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    font-size: 12px;
+    line-height: 2;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-size: 12px;
+}
+
+@media (max-width: 800px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .theater-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .detail-box,
+    .review-box,
+    .cv-box {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .theater-gallery img {
+        height: 230px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+
+    background: #B76E79;
+    color: white;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    display: none;
+    z-index: 9999;
+
+    box-shadow: 0 4px 15px #B76E7950;
+}
+
+#backToTop:hover {
+    background: #8F5260;
+    transform: translateY(-4px);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">MY PROJECTS</div>
+
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang</a>
+        <a href="#projects">Project</a>
+        <a href="#theater">Theater</a>
+        <a href="#resensi">Resensi</a>
+        <a href="#cv">CV</a>
+<a href = "index.html"> Kembali ke halaman sebelumnya</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="small-title">WELCOME TO MY WEBSITE</div>
+<div class="live-clock">
+    <span class="clock-dot"></span>
+    <span id="clock">00:00:00</span>
+    <span class="clock-label">LOCAL TIME</span>
+</div>
+<br>
+        <h1>
+            Pengenalan <span>Project</span> Saya
+        </h1>
+
+        <p>
+            Selamat datang di website pengenalan project saya.
+            Di sini saya akan memperkenalkan beberapa hasil karya,
+            tugas, dan informasi pribadi yang menjadi bagian dari
+            perjalanan belajar dan kreativitas saya.
+        </p>
+
+        <a href="#projects" class="hero-button">
+            Jelajahi Project
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="section-heading">
+        <div class="subtitle">INTRODUCTION</div>
+        <h2>Tentang Website Ini</h2>
+    </div>
+
+    <div class="about">
+        <p>
+            Website ini dibuat sebagai media untuk memperkenalkan
+            hasil karya dan dokumentasi kegiatan saya. Terdapat
+            tiga bagian utama, yaitu project Parade Theater,
+            teks resensi, dan Curriculum Vitae (CV) pribadi.
+            Melalui website ini, saya ingin menyajikan informasi
+            dengan tampilan yang menarik, terstruktur, dan mudah
+            dipahami.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+    <div class="section-heading">
+        <div class="subtitle">SMA BOASH</div>
+        <h2>Project Saya</h2>
+        <p>Berikut adalah beberapa karya yang saya buat selama belajar di SMA BOASH.</p>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <div class="card-image">🎭</div>
+            <div class="card-content">
+                <div class="number">PROJECT 01</div>
+                <h3>Parade Theater</h3>
+                <p>
+                    Project pertunjukan seni yang menggabungkan
+                    kreativitas, ekspresi, penampilan, dan kerja sama tim.
+                </p>
+                <a href="#theater" class="project-link">Lihat Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="card-image">📖</div>
+            <div class="card-content">
+                <div class="number">PROJECT 02</div>
+                <h3>Teks Resensi</h3>
+                <p>
+                    Karya tulis yang berisi ulasan dan penilaian
+                    terhadap sebuah karya.
+                </p>
+                <a href="#resensi" class="project-link">Lihat Project →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="card-image">📄</div>
+            <div class="card-content">
+                <div class="number">PROJECT 03</div>
+                <h3>CV Pribadi</h3>
+                <p>
+                    Ringkasan informasi mengenai identitas,
+                    pendidikan, keterampilan, dan pengalaman pribadi.
+                </p>
+                <a href="#cv" class="project-link">Lihat Project →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PARADE THEATER -->
+<section class="detail-section" id="theater">
+    <div class="section-heading">
+        <div class="subtitle">PROJECT 01</div>
+        <h2>Parade Theater</h2>
+        <p>Mengenal project seni theater.</p>
+    </div>
+
+    <div class="detail-box">
+
+        <h3>Pengertian Project</h3>
+        <p>
+            Parade Theater merupakan project yang berhubungan
+            dengan seni pertunjukan. Kegiatan ini menjadi wadah
+            untuk menampilkan kreativitas melalui akting,
+            ekspresi, gerakan, dialog, dan penghayatan peran.
+        </p>
+
+        <h3>Tujuan Project</h3>
+        <ul>
+            <li>Mengembangkan kreativitas dan imajinasi.</li>
+            <li>Melatih rasa percaya diri saat tampil.</li>
+            <li>Meningkatkan kemampuan bekerja sama.</li>
+            <li>Mengekspresikan ide melalui seni pertunjukan.</li>
+        </ul>
+
+        <h3>Dokumentasi Kegiatan</h3>
+        <p>
+            Berikut merupakan dokumentasi kegiatan Parade Theater
+            yang memperlihatkan kebersamaan, latihan, dan partisipasi
+            para peserta dalam kegiatan seni pertunjukan.
+        </p>
+
+        <div class="theater-gallery">
+
+            <div>
+                    <img
+    src="9.JPG"
+    alt="Foto profil"
+    style="
+        width: 100%;
+        height: 50vh;
+        object-fit: cover;
+        border: none;
+        border-radius: 0;
+        display: block;
+    "
+>
+                <div class="photo-description">
+                    <h4>01. Kebersamaan Peserta</h4>
+                    <p>
+                        Foto bersama seluruh peserta Parade Theater
+                        setelah mengikuti kegiatan. Momen ini
+                        menggambarkan kebersamaan, antusiasme,
+                        dan kekompakan dalam menyukseskan acara.
+                    </p>
+                </div>
+            </div>
+
+            <div>
+                   <img
+    src="10.JPG"
+    alt="Foto profil"
+    style="
+        width: 100%;
+        height: 50vh;
+        object-fit: cover;
+        border: none;
+        border-radius: 0;
+        display: block;
+    "
+>
+
+                <div class="photo-description">
+                    <h4>02. Proses Latihan</h4>
+                    <p>
+                        Dokumentasi peserta saat melakukan kegiatan
+                        bersama di dalam ruangan. Kegiatan ini
+                        memperlihatkan kerja sama, koordinasi,
+                        dan kekompakan selama proses persiapan.
+                    </p>
+                </div>
+            </div>
+            <div>
+                <img
+    src="11.JPG"
+    alt="Foto profil"
+    style="
+        width: 100%;
+        height: 50vh;
+        object-fit: cover;
+        border: none;
+        border-radius: 0;
+        display: block;
+    "
+>
+
+                <div class="photo-description">
+                    <h4>03. Penampilan Parade Theater</h4>
+                    <p>
+                        Dokumentasi peserta saat melakukan penampilan Theater di hari h pentas. Kegiatan ini
+                        memperlihatkan kerja keras, kehebatan,
+                        dan kekompakan selama pertunjukkan berlangsung sampai akhir acara.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- RESENSI -->
+<section id="resensi">
+    <div class="section-heading">
+        <div class="subtitle">PROJECT 02</div>
+        <h2>Teks Resensi</h2>
+        <p>Ulasan dan penilaian terhadap sebuah karya.</p>
+    </div>
+
+    <div class="review-box">
+
+        <h3>Identitas Karya</h3>
+
+        <p>
+            <span class="review-label">Judul:</span>
+            7 Prajurit Bapak<br>
+
+            <span class="review-label">Penulis/Pencipta:</span>
+            Wulan Nuramalia<br>
+
+            <span class="review-label">Jenis Karya:</span>
+            Buku Novel<br>
+
+            <span class="review-label">Tahun Terbit:</span>
+            2022
+        </p>
+
+        <div class="review-card">
+            <h3>Website Resensi Novel</h3>
+
+            <p>
+                Website ini berisi ulasan novel yang mencakup
+                sinopsis, identitas karya, serta penilaian
+                mengenai kelebihan dan kekurangan novel.
+            </p>
+
+            <a href="https://canva.link/oxp4sdsvsuxap1k"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+                Lihat Resensi →
+            </a>
+        </div>
+<br>
+        <h3>Identitas Karya</h3>
+
+        <p>
+            <span class="review-label">Judul:</span>
+            Enola Holmes<br>
+
+            <span class="review-label">Sutradara:</span>
+            Harry Bradbeer<br>
+
+            <span class="review-label">Jenis Karya:</span>
+            Film<br>
+
+            <span class="review-label">Tahun Terbit:</span>
+            2020
+        </p>
+
+        <div class="review-card">
+
+            <h3>Website Resensi Novel</h3>
+
+            <p>
+                Website ini berisi ulasan film yang mencakup
+                orientasi, sinopsis, analisis, serta evaluasi, mengenai kelebihan dan kekurangan film.
+            </p>
+
+            <a href="https://drive.google.com/file/d/1fsD4hE51fCdOcLKcm1JlGHMUKPpwkOCa/view?usp=drivesdk"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+                Lihat Resensi →
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CV -->
+<section class="cv-section" id="cv">
+
+    <div class="section-heading">
+        <div class="subtitle">PROJECT 03</div>
+        <h2>Curriculum Vitae</h2>
+        <p>Perkenalan singkat mengenai diri saya.</p>
+    </div>
+
+    <div class="cv-box">
+
+        <div class="cv-top">
+            <div class="cv-avatar">👩🏻‍🎓</div>
+
+            <h2>Queensha Nameera Salsabila</h2>
+            <p>Pelajar | Kreatif | Calon Mahasiswa Ilmu Kelautan IPB</p>
+        </div>
+
+        <p style="text-align:center; color:#80636B; font-size:14px; line-height:1.9;">
+            Curriculum Vitae ini berisi informasi mengenai
+            identitas, pendidikan, keterampilan, dan pengalaman
+            pribadi sebagai bentuk perkenalan diri.
+        </p>
+
+        <div style="text-align:center;">
+            <a href="https://canva.link/p6na112eex9m9m5"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-link">
+                Lihat CV →
+            </a>
+        </div>
+
+    </div>
+</section>
+<button id="backToTop" onclick="scrollToTop()">
+    ↑
+</button>
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Queensha Nameera Salsabila</p>
+    <p>Dibuat sebagai media pengenalan karya dan kreativitas.</p>
+
+    
+</footer>
+
+<script>
+
+// LOCAL TIME
+function updateClock() {
+    const clock = document.getElementById("clock");
+
+    if (!clock) return;
+
+    const now = new Date();
+
+    clock.textContent = now.toLocaleTimeString("id-ID", {
+        timeZone: "Asia/Jakarta",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+    });
+}
+
+// Jalankan jam langsung
+updateClock();
+
+// Perbarui setiap 1 detik
+setInterval(updateClock, 1000);
+
+
+// BACK TO TOP
+const backButton = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 300) {
+        backButton.style.display = "block";
+    } else {
+        backButton.style.display = "none";
+    }
+
+});
+
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
