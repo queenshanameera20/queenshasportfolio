@@ -1,0 +1,829 @@
+ 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Queensha</title>
+</head>
+ 
+<body style="
+    margin: 0;
+    font-family: Monospace, Sans-serif;
+    background-color: #FFF0F5;
+    color: #000000;
+">
+ 
+<!-- STICKY NAVBAR -->
+<nav class="navbar">
+    <a href="#beranda">Beranda</a>
+    <a href="#tentang">Tentang</a>
+    <a href="#akademik">Akademik</a>
+    <a href="#proyek">Proyek</a>
+<a href="#secret">Secret Message</a>
+    <a href="#mood">My Mood</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+    <!-- Bagian Header -->
+    	
+<header id="beranda" style="
+        background-color: #FFF0F5;
+        color: black;
+        text-align: center;
+        padding: 30px 20px;
+    ">
+        <h1 style="margin: 0;">Portofolio Queensha Nameera Salsabila</h1>
+        <p style="margin-bottom: 0;">
+            Pelajar | Calon Mahasiswa Ilmu Kelautan
+        </p>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px;
+    }
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+        background-color: #FFF0F5;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+    }
+
+    .navbar a {
+        color: #A85566;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .navbar a:hover {
+        color: #000000;
+        transform: translateY(-2px);
+    }
+
+    @media (max-width: 500px) {
+        .navbar {
+            gap: 15px;
+            padding: 13px 8px;
+        }
+
+        .navbar a {
+            font-size: 12px;
+        }
+    }
+
+/* SECRET MESSAGE */
+.secret-message {
+    text-align: center;
+    background-color: #fff0f3;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 40px auto;
+    max-width: 600px;
+    font-family: monospace;
+}
+
+.secret-message h2 {
+    color: #b5838d;
+}
+
+.secret-message p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.secret-message button {
+    background-color: #b5838d;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 15px;
+}
+
+.secret-message button:hover {
+    background-color: #946b75;
+}
+
+#message {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: left;
+}
+
+/* MY MOOD */
+.mood-section {
+    background-color: white;
+    padding: 30px 25px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.mood-section h2 {
+    color: #b5838d;
+}
+
+.mood-section p {
+    line-height: 1.7;
+}
+
+.mood-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.mood-button {
+    background-color: #fff0f3;
+    border: 2px solid #facfd2;
+    border-radius: 15px;
+    padding: 15px;
+    width: 110px;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.mood-button:hover {
+    background-color: #f3c4cc;
+    transform: translateY(-5px);
+}
+
+.mood-button span {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+#mood-result {
+    display: none;
+    background-color: #fff0f3;
+    color: #946b75;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+}
+
+</style>
+
+    </header>
+ 
+    <!-- Bagian Profil -->
+    <section id="tentang" style="
+        text-align: center;
+        padding: 30px 20px;
+        background-color: white;
+        margin: 20px auto;
+        max-width: 700px;
+        border-radius: 12px;
+    ">
+        <img
+            src="12.JPG"
+            alt="Foto profil"
+            style="
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                border: 4px solid #facfd2;
+            "
+        >
+ 
+        <h2 style="color: #facfd2;">
+            QUEENSHA NAMEERA SALSABILA
+        </h2>
+ 
+        <p style="line-height: 1.8;">
+            Hello! My name is Queensha Nameera Salsabila. I was born on April 20th 2009.
+As I grew, my world full of leadership, charm, and fun moments. I'm an 17-year-old female student. I interested 
+in nature, hang out, and explore something new. 
+        </p>
+    </section>
+ 
+    <!-- Bagian Keahlian -->
+   
+<!-- Bagian Kemampuan Akademik -->
+<section id="akademik" style="
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+">
+ 
+    <h2 style="
+        color: #facfd2;
+        text-align: center;
+        margin-top: 0;
+    ">
+        Kemampuan Akademik
+    </h2>
+ 
+    <p style="
+        text-align: center;
+        color: #00000;
+        line-height: 1.6;
+    ">
+        Mata pelajaran yang saya pelajari dan
+        kembangkan selama menempuh pendidikan di SMA.
+    </p>
+ 
+    <!-- Matematika -->
+    <div style="
+        background-color: #E5989B;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <h3 style="margin-top: 0; color: #000000;">
+            🔬 Biologi
+        </h3>
+        <p>
+            Mampu memahami konsep biologi,
+            melakukan penelitian, dan menyelesaikan analisis lingkungan.
+        </p>
+        <div style="
+            background-color: #000000;
+            height: 10px;
+            border-radius: 10px;
+        ">
+            <div style="
+                background-color: #f6f7f7;
+                width: 95%;
+                height: 10px;
+                border-radius: 10px;
+            "></div>
+        </div>
+        <p style="font-size: 13px; color: #000000;">
+            Penguasaan: 95%
+        </p>
+    </div>
+ 
+    <!-- Bahasa Indonesia -->
+    <div style="
+        background-color: #b5838D;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <h3 style="margin-top: 0; color: #000000;">
+            🧮 Matematika
+        </h3>
+        <p>
+            Mampu memahami rumus, melakukan perhitungan,
+            dan menyelesaikan soal.
+        </p>
+        <div style="
+            background-color: #000000;
+            height: 10px;
+            border-radius: 10px;
+        ">
+            <div style="
+                background-color: #f6f7f7;
+                width: 95%;
+                height: 10px;
+                border-radius: 10px;
+            "></div>
+        </div>
+        <p style="font-size: 13px; color: #000000;">
+             Penguasaan: 95%
+        </p>
+    </div>
+ 
+    <!-- Bahasa Inggris -->
+    <div style="
+        background-color: #6C5B78;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <h3 style="margin-top: 0; color: #000000;">
+            🌎 Bahasa Inggris
+        </h3>
+        <p>
+            Mampu memahami bahasa dengan baik, membaca teks,
+            dan melakukan percakapan kompleks.
+        </p>
+        <div style="
+            background-color: #000000;
+            height: 10px;
+            border-radius: 10px;
+        ">
+            <div style="
+                background-color: #f6f7f7;
+                width: 90%;
+                height: 10px;
+                border-radius: 10px;
+            "></div>
+        </div>
+        <p style="font-size: 13px; color: #000000;">
+             Penguasaan: 90%
+        </p>
+    </div>
+ 
+    <!-- Informatika -->
+    <div style="
+        background-color: #6D6875;
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <h3 style="margin-top: 0; color: #000000;">
+            💻 Informatika
+        </h3>
+        <p>
+            Memahami dasar komputer, algoritma,
+            serta membuat halaman web dengan HTML dan CSS.
+        </p>
+        <div style="
+            background-color: #000000;
+            height: 10px;
+            border-radius: 10px;
+        ">
+            <div style="
+                background-color: #f6f7f7;
+                width: 90%;
+                height: 10px;
+                border-radius: 10px;
+            "></div>
+        </div>
+        <p style="font-size: 13px; color: #000000;">
+            Contoh penguasaan: 90%
+        </p>
+    </div>
+ 
+</section>
+ 
+
+    <!-- Bagian Proyek -->
+   
+<!-- Bagian Proyek dan Karya Saya -->
+<section id="proyek" style="
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+">
+ 
+    <h2 style="
+        color: #facfd2;
+        text-align: center;
+        margin-top: 0;
+    ">
+        Proyek dan Karya Saya
+    </h2>
+ 
+    <p style="
+        color: #000000;
+        text-align: center;
+        line-height: 1.6;
+    ">
+        Berikut beberapa proyek dan karya yang saya
+        kerjakan selama belajar di SMA.
+    </p>
+ 
+    <!-- Proyek 1 -->
+    <div style="
+        background-color: #E4D5D3;
+        padding: 18px;
+        margin: 18px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <p style="
+            color: #a85566;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 0;
+        ">
+            BAHASA INDONESIA
+        </p>
+ 
+        <h3>Parade Theater, Teks Resensi, CV</h3>
+ 
+        <p style="line-height: 1.7;">
+            Memperlihatkan proses parade theater kelas, Membuat teks resensi tentang sebuah karya, dan Membuat CV yang menampilkan profil.
+        </p>
+ 
+        <p style="font-size: 13px; color: #475569;">
+            Kemampuan: desain web.
+        </p>
+ 
+        <a href="indo.html"
+           style="
+               display: inline-block;
+               background-color: #a85566;
+               color: white;
+               padding: 10px 16px;
+               border-radius: 6px;
+               text-decoration: none;
+           ">
+            Lihat Proyek
+        </a>
+    </div>
+ 
+    <!-- Proyek 2 -->
+    <div style="
+        background-color: #DAA5AD;
+        padding: 18px;
+        margin: 18px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <p style="
+            color: #a85566;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 0;
+        ">
+            INFORMATIKA
+        </p>
+ 
+        <h3>Arduino Uno</h3>
+ 
+        <p style="line-height: 1.7;">
+            Membuat codingan arduino uno tentang berbagai macam lampu.
+        </p>
+ 
+        <p style="font-size: 13px; color: #475569;">
+            Kemampuan: C++, desain, elektronika dasar.
+        </p>
+ 
+        <a href="arduino.html"
+           style="
+               display: inline-block;
+               background-color: #a85566;
+               color: white;
+               padding: 10px 16px;
+               border-radius: 6px;
+               text-decoration: none;
+           ">
+            Lihat Karya
+        </a>
+    </div>
+ 
+    <!-- Proyek 3 -->
+    <div style="
+        background-color: #c6858f;
+        padding: 18px;
+        margin: 18px 0;
+        border-radius: 10px;
+        border-left: 5px solid #000000;
+    ">
+        <p style="
+            color: #a85566;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 0;
+        ">
+            SOSIOLOGI
+        </p>
+ 
+        <h3>Makalah Aktivitas Anak Berkebutuhan Khusus</h3>
+ 
+        <p style="line-height: 1.7;">
+            Mengumpulkan data kebiasaan ABK, menyajikannya dalam data, dan
+            membuat kesimpulan sederhana.
+        </p>
+ 
+        <p style="font-size: 13px; color: #475569;">
+            Kemampuan: pengolahan data dan analisis.
+        </p>
+ 
+        <a href="makalah.html"
+           style="
+               display: inline-block;
+               background-color: #A85566;
+               color: white;
+               padding: 10px 16px;
+               border-radius: 6px;
+               text-decoration: none;
+           ">
+            Lihat Proyek
+        </a>
+    </div>
+ 
+</section>
+
+
+
+<!-- SECRET MESSAGE -->
+<section id="secret" class="secret-message">
+
+    <h2>💌 Secret Message</h2>
+
+    <p>
+        Ada pesan kecil yang ingin saya sampaikan
+        untuk kalian yang sudah mengunjungi portofolio saya.
+    </p>
+
+    <button type="button" onclick="showMessage()">
+        Open My Message 💗
+    </button>
+
+    <div id="message">
+        <p>
+            Halo semuanya! 👋
+            <br><br>
+            Terima kasih sudah meluangkan waktu untuk melihat
+            portofolio saya. Semoga karya dan perjalanan kecil
+            ini bisa menjadi langkah awal untuk meraih impian
+            serta cita-cita saya di masa depan.
+            <br><br>
+            Saya berharap dapat terus berkembang, belajar,
+            dan menghasilkan karya yang lebih baik ke depannya.
+            Mohon doa dan dukungannya agar setiap impian yang
+            saya miliki dapat terwujud.
+            <br><br>
+            Semoga hari-hari kalian selalu dipenuhi kebahagiaan,
+            sukacita, dan hal-hal baik. Terus semangat dalam
+            mengejar impian masing-masing! ✨
+        </p>
+    </div>
+
+</section>
+
+
+
+
+<!-- MY MOOD -->
+<section id="mood" class="mood-section">
+
+    <h2>🌷 My Mood Today</h2>
+
+    <p>
+        How are you feeling today?
+        Pilih mood kamu dan temukan pesan kecil
+        yang mungkin bisa membuat harimu lebih baik! 💗
+    </p>
+
+    <div class="mood-container">
+
+        <button class="mood-button" onclick="showMood('happy')">
+            <span>😊</span>
+            Happy
+        </button>
+
+        <button class="mood-button" onclick="showMood('sad')">
+            <span>🥺</span>
+            Sad
+        </button>
+
+        <button class="mood-button" onclick="showMood('excited')">
+            <span>🤩</span>
+            Excited
+        </button>
+
+        <button class="mood-button" onclick="showMood('tired')">
+            <span>😴</span>
+            Tired
+        </button>
+
+        <button class="mood-button" onclick="showMood('love')">
+            <span>🥰</span>
+            In Love
+        </button>
+
+        <button class="mood-button" onclick="showMood('angry')">
+            <span>😤</span>
+            Angry
+        </button>
+
+    </div>
+
+    <div id="mood-result">
+        <h3 id="mood-title"></h3>
+        <p id="mood-text"></p>
+    </div>
+
+</section>
+
+ 
+    <!-- Bagian Kontak -->
+   
+<!-- Bagian Hubungi Saya -->
+<section id="kontak" style="
+    background-color: #f6f7f7;
+    color: #000000;
+    padding: 35px 22px;
+    margin: 20px auto;
+    max-width: 660px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+">
+ 
+    <h2 style="
+        font-size: 28px;
+        margin-top: 0;
+        margin-bottom: 10px;
+    ">
+        Hubungi Saya
+    </h2>
+ 
+    <p style="
+        color: #000000;
+        line-height: 1.7;
+        margin-bottom: 28px;
+    ">
+        Terima kasih sudah mengunjungi portofolio saya.
+        Mari terhubung dan berbagi ide bersama!
+    </p>
+ 
+    <!-- Tombol WhatsApp -->
+    <a
+        href="https://wa.me/6285147161716"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="
+            display: block;
+            background-color: #b8e6bf;
+            color: white;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        "
+    >
+        💬 WhatsApp
+        <span style="
+            display: block;
+            font-size: 12px;
+            font-weight: normal;
+            margin-top: 5px;
+        ">
+            Chat langsung dengan saya
+        </span>
+    </a>
+ 
+    <!-- Tombol Instagram -->
+    <a
+        href="https://www.instagram.com/thourshaa?mdxt=MTI2enR3c21nbzA2Nw%3D%3D&utm_source=qr"
+        target="_blank"
+        rel="noopener noreferrer"
+        style="
+            display: block;
+            background-color: #facfd2;
+            color: white;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        "
+    >
+        📸 Instagram
+        <span style="
+            display: block;
+            font-size: 12px;
+            font-weight: normal;
+            margin-top: 5px;
+        ">
+            Lihat aktivitas dan karya saya
+        </span>
+    </a>
+ 
+    <!-- Tombol Email -->
+    <a
+        href="mailto:queenshanameera20@gmail.com"
+        style="
+            display: block;
+            background-color: #c5d9ed;
+            color: white;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: bold;
+        "
+    >
+        ✉️ Email
+        <span style="
+            display: block;
+            font-size: 12px;
+            font-weight: normal;
+            margin-top: 5px;
+        ">
+            Kirim pesan melalui email
+        </span>
+    </a>
+ 
+    <p style="
+        color: #a7aaad;
+        font-size: 12px;
+        margin-top: 25px;
+        margin-bottom: 0;
+    ">
+        © 2026 Queensha Nameera Salsabila | Portofolio Pribadi
+    </p>
+ 
+</section>
+ 
+
+    <!-- Bagian Footer -->
+    <footer style="
+        background-color: #a7aaad;
+        color: white;
+        text-align: center;
+        padding: 18px;
+        margin-top: 30px;
+    ">
+        <p style="margin: 0;">
+            &copy; 2026 Queensha Nameera Salsabila. Dibuat dengan HTML dan CSS Inline.
+        </p>
+    </footer>
+ 
+
+<script>
+function showMessage() {
+    let message = document.getElementById("message");
+
+    if (message.style.display === "block") {
+        message.style.display = "none";
+    } else {
+        message.style.display = "block";
+    }
+}
+
+function showMood(mood) {
+
+    let result = document.getElementById("mood-result");
+    let title = document.getElementById("mood-title");
+    let text = document.getElementById("mood-text");
+
+    let messages = {
+
+        happy: {
+            title: "😊 Keep Smiling!",
+            text: "I'm glad you're happy today! Keep spreading your positive energy and enjoy every little moment. You deserve all the happiness in the world! 💗"
+        },
+
+        sad: {
+            title: "🥺 It's Okay to Be Sad",
+            text: "Don't force yourself to always be happy. Take your time, breathe, and remember that every difficult day will eventually pass. You're stronger than you think! 🌷"
+        },
+
+        excited: {
+            title: "🤩 Enjoy Your Excitement!",
+            text: "Wow! Someone is excited today! Keep your enthusiasm alive and make beautiful memories. I hope something wonderful happens to you! ✨"
+        },
+
+        tired: {
+            title: "😴 Take a Little Rest",
+            text: "You don't have to do everything at once. Take a break, drink some water, and give yourself time to recharge. Resting is also productive! 🤍"
+        },
+
+        love: {
+            title: "🥰 Love is in the Air!",
+            text: "A heart full of love is a beautiful thing. Keep loving yourself and appreciating the people who make your life special! 💕"
+        },
+
+        angry: {
+            title: "😤 Take a Deep Breath",
+            text: "It's okay to feel angry sometimes. Take a moment to calm down, breathe deeply, and don't let one bad moment ruin your whole day. You got this! 🌸"
+        }
+
+    };
+
+    title.innerHTML = messages[mood].title;
+    text.innerHTML = messages[mood].text;
+
+    result.style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
